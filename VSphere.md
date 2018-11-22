@@ -15,7 +15,7 @@ _Server:_
  returns an Array of Hashes as specified for the get_host(name) method
 
 * get_host(name) -> Hash  
-  returns a Hash containing
+  returns a Hash containing:
     - :name
     - :vm_names => String[] with the names of the VMs running on this host 
     - :model
