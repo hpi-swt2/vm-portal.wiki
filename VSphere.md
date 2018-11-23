@@ -42,3 +42,7 @@ _VM:_
         - yellow - Intermittent heartbeat. May be due to guest load.
         - green - Guest operating system is responding normally.
     - :summary => [a VSphere VirtualMachineSummary object](https://code.vmware.com/apis/196/vsphere#/doc/vim.vm.Summary.html) containing detailed information about the VM
+
+**Capabilities and Documentation of the VMSphere API that is used by our API**
+
+* https://code.vmware.com/apis/196/vsphere#/doc/vim.VirtualMachine.html
