@@ -5,7 +5,7 @@ The communication to the VSphere API is wrapped in the VmApi class. It provides 
 
 _Server:_
 * all_clusters -> Hash[]  
- (selection of properties of ComputeResource Object from the VMSphere API)  
+ (selection of properties of ComputeResource Object provided by the VMSphere API)  
  returns an Array of Hashes:  
     - :name
     - :stats   
@@ -16,7 +16,7 @@ _Server:_
  returns an Array of Hashes as specified for the get_host(name) method
 
 * get_host(name) -> Hash  
-  (selection of properties of HostSystem Object from the VMSphere API)  
+  (selection of properties of HostSystem Object provided by the VMSphere API)  
   returns a Hash containing:
     - :name
     - :vm_names => String[] with the names of the VMs running on this host 
@@ -28,7 +28,7 @@ _Server:_
 
 _VM:_
 * all_vms -> Hash[] 
- (selection of properties of VirtualMachine Object from the VMSphere API)  
+ (selection of properties of VirtualMachine Object provided by the VMSphere API)  
  returns an Array of Hashes containing:
     - :name
     - :state => boolean set to true then VM is powered on 
