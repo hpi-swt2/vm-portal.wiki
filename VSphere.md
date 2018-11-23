@@ -5,7 +5,7 @@ The communication to the VSphere API is wrapped in the VmApi class. It provides 
 
 _Server:_
 * all_clusters -> Hash[]  
- (selection of properties of ComputeResource Object from the VMSphere API)
+ (selection of properties of ComputeResource Object from the VMSphere API)  
  returns an Array of Hashes:  
     - :name
     - :stats   
