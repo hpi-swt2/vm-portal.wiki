@@ -5,7 +5,7 @@ The communication to the VSphere API is wrapped in the VmApi class. It provides 
 
 _Server:_
 * all_clusters -> Hash[]  
- returns a Hash containing:  
+ returns an Array of Hashes:  
     - :name
     - :stats   
     - :cores 
