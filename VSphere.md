@@ -26,7 +26,8 @@ _Server:_
     - :summary => [a VSphere HostListSummary object](https://code.vmware.com/apis/196/vsphere#/doc/vim.host.Summary.html) containing detailed information about the host
 
 _VM:_
-* all_vms -> Hash[]  
+* all_vms -> Hash[] 
+ (selection of properties of VirtualMachine Object from the VMSphere API)  
  returns an Array of Hashes containing:
     - :name
     - :state => boolean set to true then VM is powered on 
