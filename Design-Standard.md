@@ -1,4 +1,4 @@
-# Design Standart
+# Design Standard
 
 For the HART project we choose to use the bootstrap front-end framework. It is imported automatically as a ruby gem. A little bit of documentation for usage in rails applications can be found in the [README of the bootstrap-rubygem project](https://github.com/twbs/bootstrap-rubygem/blob/master/README.md). Documentation for bootstrap in general can of course be found [on the official bootstrap website](https://getbootstrap.com/docs/4.1/).
 
