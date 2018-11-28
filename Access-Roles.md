@@ -1,4 +1,4 @@
-HART is supposed to bring functionality depending on the role a user has
+HART is supposed to bring functionality depending on the role a user has    
 There will be three types of users:
 
 ### user
