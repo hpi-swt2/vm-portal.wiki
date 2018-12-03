@@ -39,6 +39,7 @@ _VM:_
     - :name
     - :boot_time
     - :host => name of the host the VM runs on,
+    - :state => boolean set to true then VM is powered on,
     - :guestHeartbeatStatus => String
         - gray - VMware Tools are not installed or not running.
         - red - No heartbeat. Guest operating system may have stopped responding.
