@@ -45,7 +45,7 @@ end
 
 - `<user> == current_user`
 
-An controller method could look like this:
+A controller method could look like this:
 ```ruby
   def authenticate_current_user
     @user = User.find(params[:id])
