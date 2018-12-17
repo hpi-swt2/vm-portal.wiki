@@ -6,7 +6,7 @@ This page describes how to manage the user roles: **user**, **employee**, **admi
 - `<user>.employee?`
 - `<user>.admin?`
 
-_Note: this relation is exclusive and not transitive_
+_Note: the checks are exclusive_
 
 ### Restrict user access for role in controller
 
