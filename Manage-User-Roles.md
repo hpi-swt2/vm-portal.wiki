@@ -44,3 +44,11 @@ end
 ### Check if logged in user is requested user
 
 - `<user> == current_user`
+
+An controller method could look like this:
+```ruby
+  def authenticate_current_user
+    @user = User.find(params[:id])
+    redirect_to @user unless current_user == @user
+  end
+```
