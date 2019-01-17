@@ -1,3 +1,3 @@
 # Overview over current architecture
 
-![Diagram](diagrams/class-diagram.png)
+![Diagram](diagrams/class_diagram.png)
