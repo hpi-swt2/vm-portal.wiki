@@ -1,3 +1,3 @@
 # Overview over current architecture
 
-![Diagram](diagrams/class_diagram.png)
+![Class Diagram](/diagrams/class_diagram.png)
