@@ -20,3 +20,4 @@ The roles have different access as is shown below:
 | their profile page  | archive his vm's  | archive vm's  |
 | edit ssh-key  |   | manage vm requests  |
 |   |   | edit vm-templates  |
+|   |   | see hosts  |
