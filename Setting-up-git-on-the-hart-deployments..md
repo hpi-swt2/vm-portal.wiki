@@ -34,6 +34,6 @@ test:
     GITHUB_USER_NAME: test_user_name
     GITHUB_USER_EMAIL: test_user_email
 ```
- 7. `git clone git@github.com-hart-bot:hpi-epic/epic-user-config.git` once to make sure it works, and to add it to your trusted shh hosts.
+ 7. `git clone git@github.com-hart-bot:hpi-epic/epic-user-config.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
 
  *You should be good to go!*
