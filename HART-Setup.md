@@ -4,7 +4,7 @@ This page will try to give you a complete overview on how to setup HART. This se
 
 ## Create the first admin
 By default, every user that logs in the first time, its role will be `User`. But for changing other users roles, we need to have an admin. Therefore, we need to create the first `Admin`.  
-1. Open the rails console in the production environment `RAILS_ENV=production rails c
+1. Open the rails console in the production environment `RAILS_ENV=production rails c`
 2. Get the user you want to appoint as an admin by `user = User.find_by_email("<E-mail address>")`
 3. Make him an admin `user.role="admin"
 4. And save it (might take some time) `user.save`
