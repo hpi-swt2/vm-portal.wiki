@@ -3,7 +3,12 @@ This page will try to give you a complete overview on how to setup HART. This se
 
 
 ## Create the first admin
-By default, every user that logs in the first time, its role will be `User`. But for changing other users roles, we need to have an admin. Therefore, we need to create the first `Admin`.
+By default, every user that logs in the first time, its role will be `User`. But for changing other users roles, we need to have an admin. Therefore, we need to create the first `Admin`.  
+1. Open the rails console in the production environment `RAILS_ENV=production rails c
+2. Get the user you want to appoint as an admin by `user = User.find_by_email("<E-mail address>")`
+3. Make him an admin `user.role="admin"
+4. And save it (might take some time) `user.save`
+5. Now exit the console via `exit` and we have our first admin.
 
 To change a users role to admin, open the rails console by typing `rails console -e production` in your terminal.
 An interactive ruby shell will open.
@@ -12,6 +17,7 @@ You now have direct access to the HART-backend. To promote a specific user to be
 User.find_by_email('my@email.com').update!(role: :admin)
 ```
 Don't forget to replace my@email.com with the email of the user you want to set as admin.
+
 
 ## Setup Git(Hub)
 In order to have HART working with Git (let it store its Puppet files in the Git), follow these steps
