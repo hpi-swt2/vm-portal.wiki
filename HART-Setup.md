@@ -1,6 +1,7 @@
 This page will try to give you a complete overview on how to setup HART. This setup is written for UNIXoid systems, Windows is currently not supported.  
 
-
+## General Setup
+1. Clone the HART repository `git clone https://github.com/hpi-swt2/vm-portal.git`
 
 ## Create the first admin
 By default, every user that logs in the first time, its role will be `User`. But for changing other users roles, we need to have an admin. Therefore, we need to create the first `Admin`.  
