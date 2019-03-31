@@ -19,4 +19,9 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
     IdentityFile ~/.ssh/id_rsa_<GitHub username>
  ```
  6. `git clone git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
- 7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`.
+ 7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`. They have to look as following:
+- Repository URL: `git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git`
+- Repository Name: `<Repository name>`
+- Git Branch: should be `master`, but you can also define another one
+- Github Username: `<GitHub username>`
+- Github User E-Mail: `<Github user e-mail>`
