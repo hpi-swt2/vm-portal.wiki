@@ -18,5 +18,5 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
     ServerAliveCountMax 120
     IdentityFile ~/.ssh/id_rsa_<GitHub username>
  ```
- 6. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`.
- 7. `git clone git@github.com-hart-bot:hpi-epic/epic-user-config.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
+ 6. `git clone git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
+ 7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`.
