@@ -1,7 +1,12 @@
-This page will try to give you a complete overview on how to setup HART. This setup is written for UNIXoid systems, Windows is currently not supported. 
+This page will try to give you a complete overview on how to setup HART. This setup is written for UNIXoid systems, Windows is currently not supported.  
 
 
-## Setup Git
+
+## Create the first admin
+By default, every user that logs in the first time, its role will be `User`. But for changing other users roles, we need to have an admin. Therefore, we need to create the first `Admin`.
+
+
+## Setup Git(Hub)
 In order to have HART working with Git (let it store its Puppet files in the Git), follow these steps
 
  1. Create a GitHub user you want to use to perform the pushes. 
@@ -19,7 +24,7 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
     IdentityFile ~/.ssh/id_rsa_<GitHub username>
  ```
  6. `git clone git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
- 7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`. They have to look as following:
+ 7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit` (Admins only, therefore create the first admin first). They have to look as following:
 - Repository URL: `git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git`
 - Repository Name: `<Repository name>`
 - Git Branch: should be `master`, but you can also define another one
