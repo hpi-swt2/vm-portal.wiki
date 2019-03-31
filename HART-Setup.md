@@ -18,24 +18,5 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
     ServerAliveCountMax 120
     IdentityFile ~/.ssh/id_rsa_<GitHub username>
  ```
- 6. Go to `/var/www/vm-swt-hrmt-master.eaalab.hpi.uni-potsdam.de/shared/config` and add a `environment_variables.yml` containing the following:
-```
-development:
-    GIT_REPOSITORY_URL: GIT_REPOSITORY_URL
-    GIT_REPOSITORY_NAME: GIT_REPOSITORY_NAME
-    GITHUB_USER_NAME: GITHUB_USER_NAME
-    GITHUB_USER_EMAIL: GITHUB_USER_EMAIL
-
-production:
-    GIT_REPOSITORY_URL: git@github.com-hart-bot:hpi-epic/epic-user-config.git
-    GIT_REPOSITORY_NAME: epic-user-config
-    GITHUB_USER_NAME: hart-bot
-    GITHUB_USER_EMAIL: hart@epic-hpi.de
-
-test:
-    GIT_REPOSITORY_URL: test_repository_url
-    GIT_REPOSITORY_NAME: test_repository_name
-    GITHUB_USER_NAME: test_user_name
-    GITHUB_USER_EMAIL: test_user_email
-```
+ 6. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit`.
  7. `git clone git@github.com-hart-bot:hpi-epic/epic-user-config.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
