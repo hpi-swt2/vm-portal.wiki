@@ -40,8 +40,7 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
 ## Setup HPI OpenID Connect
 To enable the user authentification via HPI OpenID Connect, the following steps are necessary. The configuration of the Devise gem for the communication with the OpenID service is done in config/initializers/devise.rb. 
 
- 1. Register a new client on `https://oidc.hpi.de`
-    `redirect_uri: <url>/users/auth/hpi/callback`
+ 1. Register a new client on `https://oidc.hpi.de`. The redirect uri must have the following schema: `<url>/users/auth/hpi/callback`
  2. Execute `EDITOR=vim rails credentials:edit` in the root folder of the application to edit the encrypted credentials
  3. Add the following information:
  ```
