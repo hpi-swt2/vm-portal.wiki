@@ -29,10 +29,23 @@ Save the key in `~/.ssh/id_rsa_<GitHub username>` and make sure not to enter a p
     ServerAliveCountMax 120
     IdentityFile ~/.ssh/id_rsa_<GitHub username>
  ```
- 6. `git clone git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterwards.
+ 6. `git clone git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git` once to make sure it works, and to add it to your trusted ssh hosts. You can remove the cloned folder afterward.
  7. Open up HART and enter the Git settings which can be found here: `/app_settings/1/edit` (Admins only, therefore create the first admin first). They have to look as following:
 - Repository URL: `git@github.com-<GitHub username>:<Repository owner>/<Repository name>.git`
 - Repository Name: `<Repository name>`
 - Git Branch: should be `master`, but you can also define another one
 - Github Username: `<GitHub username>`
 - Github User E-Mail: `<Github user e-mail>`
+
+## Setup HPI OpenID Connect
+To enable the user authentification via HPI OpenID Connect, the following steps are necessary. The configuration of the Devise gem for the communication with the OpenID service is done in config/initializers/devise.rb. 
+
+ 1. Register a new client on `https://oidc.hpi.de`
+ 2. Execute `EDITOR=vim rails credentials:edit` in the root folder of the application to edit the encrypted credentials
+ 3. Add the following information:
+ ```
+ hpi_openid:
+   client_id: <client_id>
+   client_secret: <secret> 
+   redirect_uri: <base_url>/users/auth/hpi/callback
+ ```       
